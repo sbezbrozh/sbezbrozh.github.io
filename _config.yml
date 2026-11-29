@@ -11,14 +11,12 @@ title: Serafim Bezbrozh | Portfolio   # Text im Browser Tab
 # ---------------------------------------------------------------
 name: Serafim Bezbrozh
 greeting: Ich bin              # erscheint als "Ich bin Serafim"
-headline: Maschinenbau an der ETH Zürich · Robotik, Konstruktion und Machine Learning
+headline: Student der Maschineningenieurwissenschaften an der ETH Zürich
 description: >- # nicht entfernen: alles bis zum nächsten Abschnitt wird ein Absatz
   Ich studiere seit September 2026 Maschineningenieurwissenschaften an der ETH Zürich.
-  Mein Abitur habe ich als Jahrgangsbester mit 1,0 abgeschlossen, ausgezeichnet mit dem
-  DMV und DPG Abiturpreis. Mein aktuelles Projekt ist Gnomo, ein autonomer Roboter, der
-  Tischtennisbälle in der Halle einsammelt: vom vollständigen CAD Modell in Fusion über
-  eine eigene Ballerkennung mit neuronalem Netz bis zur Echtzeitfirmware und einer
-  Simulation der ganzen Mission. Ich suche ein erstes Praktikum im Maschinenbau.
+  Neben dem Studium arbeite ich an einem Roboter, der nach dem Tischtennistraining die Bälle
+  in der Halle einsammelt. Auf dieser Seite stelle ich das Projekt vor und erzähle, wie weit
+  ich bisher gekommen bin. Gerade suche ich mein erstes Praktikum im Maschinenbau.
 
 # Profilbild: Datei in assets/images/profile-image/ ablegen und hier den Namen anpassen.
 # Quadratisch, mindestens 600 x 600 px.
@@ -43,189 +41,160 @@ external-links:
 email: sbezbrozh@student.ethz.ch
 
 # ---------------------------------------------------------------
-# Über mich (eigener Abschnitt, aus dem Lebenslauf)
+# Über mich: Text wie im Lebenslauf
+# Ein Eintrag hat title (fett), date (rechts), text (Absatz) und/oder bullets (Liste).
 # ---------------------------------------------------------------
 about:
   - category: Ausbildung
     entries:
       - title: ETH Zürich, B.Sc. Maschineningenieurwissenschaften
-        date: seit 09/2026
-      - title: Adolf Reichwein Gymnasium Heusenstamm
-        date: 08/2022 bis 06/2026
-        text: Abitur als Jahrgangsbester mit 1,0. Tutorensprecher und Vertreter des Tutoriums Physik.
-      - title: Schülerstudium an der Goethe Universität Frankfurt
-        date: 09/2023 bis 03/2026
-        text: Mehr als 10 Module in Mathematik und Physik besucht. Analysis I und II sowie Lineare Algebra I und II bestanden.
+        date: 09/2026 – heute
+      - title: Adolf-Reichwein-Gymnasium Heusenstamm
+        date: 08/2022 – 06/2026
+        bullets:
+          - Abitur als Jahrgangsbester mit der Note 1,0 abgeschlossen
+          - Tutorensprecher und Vertreter des Tutoriums Physik (Q1 – Q4)
+      - title: Schülerstudium an der Goethe-Universität Frankfurt am Main
+        date: 09/2023 – 03/2026
+        bullets:
+          - "Teilnahme an mehr als 10 Modulen des Fachbereichs Mathematik & Physik, darunter Analysis I & II, Lineare Algebra I & II, Diskrete Mathematik, Numerik, experimentelle Physik, theoretische Physik"
+          - "Erfolgreiches Bestehen mehrerer Module des Fachbereichs Mathematik: Analysis I & II, sowie Lineare Algebra I & II"
       - title: Strothoff International School Dreieich
-        date: 08/2016 bis 08/2022
-        text: Vollstipendium für schulische und außerschulische Leistungen, Unterricht auf Englisch.
+        date: 08/2016 – 08/2022
+        bullets:
+          - Vollstipendium aufgrund von herausragenden schulischen und außerschulischen Leistungen, Unterricht in englischer Sprache
 
   - category: Erfahrung
     entries:
-      - title: AMIV an der ETH, External Relations Team und Kontakt Team
-        date: seit 09/2026
-        text: Pflege und Ausbau der Kontakte des Fachvereins zu Unternehmen und Industriepartnern.
-      - title: Online Nachhilfelehrer auf Superprof.de
-        date: seit 05/2025
-        text: Mathematik, Physik und Chemie für über 30 Schüler, Vorbereitung auf Abitur, Matura und Universitätsklausuren.
-      - title: Ehrenamtlicher Tischtennistrainer
-        date: seit 03/2021
-        text: Über 50 Spieler vom Anfänger bis zum Leistungssportler, Einzel und Gruppentraining, Lehrgänge und Workshops.
-      - title: Ehrenamtlicher Nachhilfelehrer
-        date: seit 08/2022
-        text: Mathematik und Physik für Schüler mit finanziellen Schwierigkeiten und Migrationshintergrund.
+      - title: "AMIV an der ETH: AMIV External Relations Team & AMIV Kontakt Team"
+        date: 09/2026 – heute
+        text: Unterstützung der externen Beziehungen des Studierendenvereins sowie Pflege und Ausbau von Kontakten zu Unternehmen und Industriepartnern
+      - title: Online-Nachhilfelehrer auf Superprof.de
+        date: 05/2025 – heute
+        text: Unterricht in Mathematik, Physik & Chemie mit über 30 Schülern, die ich auf Abitur / Matura, sowie verschiedene Universitätsklausuren vorbereitet habe
 
-  - category: Auszeichnungen
+  - category: Ehrungen und Auszeichnungen
     entries:
-      - title: Stipendium der Stiftung Sparkasse Langen Seligenstadt
+      - text: Stipendiat der Stiftung Sparkasse Langen-Seligenstadt mit einem Stipendium in Höhe von 2.000 € zur Förderung des Bachelorstudiums an der ETH Zürich aufgrund herausragender akademischer Leistungen
         date: 10/2026
-        text: Förderung des Bachelorstudiums an der ETH Zürich für herausragende akademische Leistungen.
-      - title: DMV Abiturpreis Mathematik
+      - text: DMV-Abiturpreis verliehen von der Deutschen Mathematiker-Vereinigung e. V. (DMV) für herausragende akademische Erfolge im Fach Mathematik (durchgehend 15 Punkte)
         date: 06/2026
-        text: Deutsche Mathematiker Vereinigung, durchgehend 15 Punkte.
-      - title: DPG Abiturpreis Physik
+      - text: DPG-Abiturpreis verliehen von der Deutschen Physikalischen Gesellschaft e. V. (DPG) für herausragende akademische Erfolge im Fach Physik (durchgehend 15 Punkte)
         date: 06/2026
-        text: Deutsche Physikalische Gesellschaft, durchgehend 15 Punkte.
-      - title: e fellows.net Stipendium
+      - text: e-fellows.net-Stipendium für exzellente schulische Leistungen während des Abiturs
         date: 06/2026
-      - title: Tischtennis Leistungssport
-        text: Zweimal Bronze bei den Deutschen Meisterschaften (2023, 2024), mehrfach Platz 1 in Hessen, Regionalliga (4. Liga).
+
+  - category: Gesellschaftliches Engagement
+    entries:
+      - text: Ehrenamtlicher Nachhilfelehrer in Mathematik und Physik für Schüler mit finanziellen Schwierigkeiten und mit Migrationshintergrund
+        date: 08/2022 – heute
+      - text: "Ehrenamtlicher Tischtennistrainer: Betreuung von über 50 Tischtennisspielern vom Anfänger bis zum Leistungssportler durch Einzeltraining, wöchentliche Gruppentrainings, sowie durch regelmäßige Lehrgänge / Workshops an Wochenenden und in den Ferien"
+        date: 03/2021 – heute
+
+  - category: Interessen
+    entries:
+      - bullets:
+          - "Tischtennis-Leistungssport: 2x Bronzemedaille bei den Deutschen Meisterschaften (2023, 2024), mehrfach Platz 1 in Hessen, Regionalligaspieler (4. Deutsche Liga)"
+          - "Sprachen und Kulturen: 5 Sprachen fließend, Grundkenntnisse in 2 weiteren Sprachen"
+          - "Klavierspielen: seit dem 3. Lebensjahr, Teilnahme an Konzerten & öffentlichen Aufführungen; Ukulele als Hobby"
+          - "Schachspielen: 1700 Elo auf chess.com"
 
 # ---------------------------------------------------------------
-# Skills (Kategorien mit Werkzeugen)
+# Skills: wie im Lebenslauf
 # ---------------------------------------------------------------
 skills:
-  - category: CAD und Konstruktion
-    tools:
-    - Autodesk Fusion
-    - Siemens NX
-    - Gelenke und Bewegungsstudien
-    - Kollisionsprüfung
-    - Konstruktion für 3D Druck (PETG, TPU)
   - category: Programmierung
     tools:
-    - Python
-    - C++
-    - NumPy, Pandas, Matplotlib
-    - scikit-learn
-    - Embedded C++ (RP2350)
-  - category: Machine Learning und Robotik
+    - Grundkenntnisse in Python, C++
+    - Datenverarbeitung mit NumPy, Pandas, Matplotlib, scikit-learn
+  - category: CAD
     tools:
-    - Objekterkennung (CenterNet Prinzip)
-    - Synthetische Trainingsdaten
-    - Tracking und Sensorfusion
-    - A* Pfadplanung
-    - Simulation als Systemtest
-  - category: Elektronik und Regelung
+    - Kenntnisse in Siemens NX, Autodesk Fusion 360
+    - Erfahrung im 3D-Druck
+  - category: Machine Learning
     tools:
-    - Raspberry Pi 5, Pico 2
-    - Motortreiber und Encoder
-    - PI Regler mit Vorsteuerung
-    - UART Protokoll (COBS, CRC16)
-    - Akku und Leistungsauslegung
-  - category: KI Werkzeuge
-    tools:
-    - Claude
-    - Prompt Engineering
-    - KI Agenten und Automatisierung
-  - category: Sprachen
+    - Praktische Erfahrungen mit ML im Rahmen eines Tischtennisroboterprojekts
+  - category: Sprachkenntnisse
     tools:
     - Deutsch (Muttersprache)
     - Russisch (Muttersprache)
     - Englisch (C2)
     - Spanisch (C1)
-    - Mandarin (B2)
+    - Mandarin-Chinesisch (B2)
 
 # ---------------------------------------------------------------
 # Englische Version (Seiten unter /en/). Gleicher Aufbau wie oben.
 # ---------------------------------------------------------------
 en:
   greeting: I'm
-  headline: Mechanical Engineering at ETH Zurich · Robotics, Design and Machine Learning
+  headline: Mechanical Engineering student at ETH Zurich
   description: >-
     I have been studying Mechanical Engineering at ETH Zurich since September 2026.
-    I graduated top of my class from secondary school with a perfect 1.0 Abitur and received
-    the national subject prizes in mathematics (DMV) and physics (DPG). My current project is
-    Gnomo, an autonomous robot that collects table tennis balls in sports halls: from a complete
-    CAD model in Fusion and a custom neural network for ball detection to real time firmware
-    and a simulation of the entire mission. I am looking for my first mechanical engineering internship.
+    Alongside my studies I am working on a robot that collects the balls in the hall after
+    table tennis training. On this site I present the project and show how far I have got so far.
+    I am currently looking for my first mechanical engineering internship.
   about:
     - category: Education
       entries:
         - title: ETH Zurich, B.Sc. Mechanical Engineering
-          date: since 09/2026
-        - title: Adolf Reichwein Gymnasium Heusenstamm, Germany
-          date: 08/2022 to 06/2026
-          text: Abitur (German university entrance qualification) with 1.0, top of my class. Student tutor representative and physics tutorial representative.
-        - title: Early university studies at Goethe University Frankfurt
-          date: 09/2023 to 03/2026
-          text: Attended more than 10 mathematics and physics modules alongside school. Passed Analysis I and II and Linear Algebra I and II.
+          date: 09/2026 – present
+        - title: Adolf-Reichwein-Gymnasium Heusenstamm, Germany
+          date: 08/2022 – 06/2026
+          bullets:
+            - Graduated top of my year with an Abitur grade of 1.0 (the highest possible grade)
+            - Student tutor spokesperson and representative of the physics tutorial (Q1 – Q4)
+        - title: Early university studies at Goethe University Frankfurt am Main
+          date: 09/2023 – 03/2026
+          bullets:
+            - "Attended more than 10 modules of the mathematics & physics faculty, including Analysis I & II, Linear Algebra I & II, Discrete Mathematics, Numerical Analysis, Experimental Physics and Theoretical Physics"
+            - "Successfully passed several modules of the mathematics faculty: Analysis I & II and Linear Algebra I & II"
         - title: Strothoff International School Dreieich, Germany
-          date: 08/2016 to 08/2022
-          text: Full scholarship for academic and extracurricular achievement, taught in English.
+          date: 08/2016 – 08/2022
+          bullets:
+            - Full scholarship for outstanding academic and extracurricular achievement, taught in English
     - category: Experience
       entries:
-        - title: AMIV at ETH, External Relations Team and Kontakt Team
-          date: since 09/2026
-          text: Maintaining and expanding the student association's relationships with companies and industry partners.
-        - title: Online tutor on Superprof
-          date: since 05/2025
-          text: Mathematics, physics and chemistry for more than 30 students, preparing them for the Abitur, the Matura and university exams.
-        - title: Volunteer table tennis coach
-          date: since 03/2021
-          text: More than 50 players from beginners to competitive athletes; individual and group training, camps and workshops.
-        - title: Volunteer tutor
-          date: since 08/2022
-          text: Mathematics and physics for students facing financial hardship and students with a migration background.
-    - category: Awards
+        - title: "AMIV at ETH: AMIV External Relations Team & AMIV Kontakt Team"
+          date: 09/2026 – present
+          text: Supporting the student association's external relations and maintaining and expanding contacts with companies and industry partners
+        - title: Online tutor on Superprof.de
+          date: 05/2025 – present
+          text: Teaching mathematics, physics & chemistry to more than 30 students, whom I prepared for the Abitur / Matura and for various university exams
+    - category: Honours and Awards
       entries:
-        - title: Scholarship of the Stiftung Sparkasse Langen Seligenstadt
+        - text: Scholarship of the Stiftung Sparkasse Langen-Seligenstadt of €2,000 to support my bachelor's studies at ETH Zurich, awarded for outstanding academic achievement
           date: 10/2026
-          text: Funding for my bachelor's studies at ETH Zurich for outstanding academic achievement.
-        - title: DMV Abitur Prize in Mathematics
+        - text: DMV Abitur Prize, awarded by the German Mathematical Society (DMV) for outstanding academic achievement in mathematics (top marks of 15 points throughout)
           date: 06/2026
-          text: German Mathematical Society, top marks (15 of 15 points) throughout.
-        - title: DPG Abitur Prize in Physics
+        - text: DPG Abitur Prize, awarded by the German Physical Society (DPG) for outstanding academic achievement in physics (top marks of 15 points throughout)
           date: 06/2026
-          text: German Physical Society, top marks (15 of 15 points) throughout.
-        - title: e fellows.net scholarship
+        - text: e-fellows.net scholarship for excellent academic performance during the Abitur
           date: 06/2026
-        - title: Competitive table tennis
-          text: Two bronze medals at the German Championships (2023, 2024), multiple Hessian champion, Regionalliga (4th German league).
+    - category: Volunteering
+      entries:
+        - text: Volunteer tutor in mathematics and physics for students facing financial difficulties and students with a migration background
+          date: 08/2022 – present
+        - text: "Volunteer table tennis coach: coaching more than 50 table tennis players, from beginners to competitive athletes, through individual training, weekly group sessions and regular camps / workshops on weekends and during the holidays"
+          date: 03/2021 – present
+    - category: Interests
+      entries:
+        - bullets:
+            - "Competitive table tennis: 2x bronze medal at the German Championships (2023, 2024), multiple times first place in Hesse, Regionalliga player (4th German league)"
+            - "Languages and cultures: fluent in 5 languages, basic knowledge of 2 more"
+            - "Piano: playing since the age of 3, concerts & public performances; ukulele as a hobby"
+            - "Chess: 1700 Elo on chess.com"
   skills:
-    - category: CAD and Design
-      tools:
-      - Autodesk Fusion
-      - Siemens NX
-      - Joints and motion studies
-      - Interference checks
-      - Design for 3D printing (PETG, TPU)
     - category: Programming
       tools:
-      - Python
-      - C++
-      - NumPy, Pandas, Matplotlib
-      - scikit-learn
-      - Embedded C++ (RP2350)
-    - category: Machine Learning and Robotics
+      - Basic knowledge of Python, C++
+      - Data processing with NumPy, Pandas, Matplotlib, scikit-learn
+    - category: CAD
       tools:
-      - Object detection (CenterNet approach)
-      - Synthetic training data
-      - Tracking and sensor fusion
-      - A* path planning
-      - Simulation as a system test
-    - category: Electronics and Control
+      - Knowledge of Siemens NX, Autodesk Fusion 360
+      - Experience with 3D printing
+    - category: Machine Learning
       tools:
-      - Raspberry Pi 5, Pico 2
-      - Motor drivers and encoders
-      - PI control with feedforward
-      - UART protocol (COBS, CRC16)
-      - Battery and power budgeting
-    - category: AI Tools
-      tools:
-      - Claude
-      - Prompt engineering
-      - AI agents and automation
+      - Practical experience with ML in a table tennis robot project
     - category: Languages
       tools:
       - German (native)
@@ -243,7 +212,7 @@ en:
 formspree-key:
 
 # ---------------------------------------------------------------
-# Farben. Abgestimmt auf Gnomo: dunkles Blaugrau und Ballorange.
+# Farben: dunkles Blaugrau und Orange.
 # ---------------------------------------------------------------
 colors:
   text: "#0f1720"

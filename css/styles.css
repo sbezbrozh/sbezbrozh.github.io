@@ -967,8 +967,6 @@ footer p {
 .post-view .content td, .post-view .content th { font-size: 14px; line-height: 1.45; vertical-align: top; color: var(--text-color); }
 .post-view .content table { display: table; width: 100%; }
 @media (max-width: 768px) { .post-view .content table { display: block; overflow-x: auto; } }
-.post-view .content table:first-child tr td { font-size: 13px; color: #66717e; }
-.post-view .content table:first-child th { font-size: 22px; font-weight: 600; color: var(--highlight-color); background: transparent; }
 .post-view .content .image-gallery { margin: 12px 0 6px; }
 .post-view .content .image-gallery img { border: 1px solid var(--border-color); border-radius: 6px; }
 .post-view .summary img { object-fit: contain; background: #fcfcfb; }
@@ -983,21 +981,27 @@ footer p {
 /* Projektkarte: Bild nicht abschneiden */
 .project-card img { object-fit: contain; background: #fcfcfb; }
 
-/* Über mich */
+/* Über mich, aufgebaut wie der Lebenslauf */
 .about-section { margin-bottom: 100px; }
 .about-section h2 { font-size: 34px; margin-bottom: 15px; }
-.about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 15px; }
-.about-card {
-    padding: 15px 18px; border-radius: 15px; border: 1px solid rgba(0, 0, 0, 0.05);
+.cv {
+    padding: 10px 28px 18px; border-radius: 15px; border: 1px solid rgba(0, 0, 0, 0.05);
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
 }
-.about-card .category-label { font-size: 20px; font-weight: 600; display: block; margin-bottom: 8px; }
-.about-card ul { list-style: none; padding: 0; }
-.about-card li { padding: 9px 0; border-top: 1px solid var(--border-color); }
-.about-row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
-.about-title { font-weight: 600; font-size: 15px; line-height: 1.35; }
-.about-date { font-size: 12.5px; color: #66717e; white-space: nowrap; }
-.about-card p { font-size: 14px; line-height: 1.5; color: #3d4753; margin: 3px 0 0; }
+.cv-block { padding-top: 14px; }
+.cv-heading {
+    font-size: 15px !important; font-weight: 600 !important; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--text-color); border-bottom: 1px solid var(--text-color); padding-bottom: 4px; margin-bottom: 4px;
+}
+.cv-entry { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 28px; padding: 9px 0; border-bottom: 1px solid var(--border-color); }
+.cv-block .cv-entry:last-child { border-bottom: 0; }
+.cv-main { min-width: 0; }
+.cv-title { font-weight: 600; font-size: 15.5px !important; line-height: 1.45; margin: 0 !important; }
+.cv-text { font-size: 15px !important; line-height: 1.55; margin: 2px 0 0 !important; color: #2b333d !important; }
+.cv-title + .cv-text { margin-top: 2px !important; }
+.cv-bullets { margin: 4px 0 0 18px; padding: 0; }
+.cv-bullets li { font-size: 15px; line-height: 1.55; color: #2b333d; margin-bottom: 2px; }
+.cv-date { font-size: 14px; color: #555f6b; white-space: nowrap; padding-top: 1px; font-variant-numeric: tabular-nums; }
 
 /* Kontakt ohne Formular */
 .contact-direct { text-align: center; width: 100%; }
@@ -1007,12 +1011,12 @@ footer p {
 .contact-links a:hover { color: var(--highlight-color); }
 
 @media (max-width: 600px) {
-    .about-grid { grid-template-columns: 1fr; }
-    .about-row { flex-direction: column; gap: 2px; }
+    .cv { padding: 6px 16px 14px; }
+    .cv-entry { grid-template-columns: 1fr; }
+    .cv-date { order: -1; font-size: 13px; padding: 0 0 2px; }
 }
 @media (max-width: 768px) {
     .post-view .content td, .post-view .content th { font-size: 12.5px; min-width: 110px; }
-    .post-view .content table:first-child th { font-size: 17px; }
 }
 
 /* Sprachumschalter DE / EN */

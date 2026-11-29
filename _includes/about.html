@@ -1,22 +1,25 @@
 {% include lang.html %}
-<!-- Über mich: Inhalte kommen aus "about" in _config.yml -->
+<!-- Über mich: Inhalte kommen aus "about" in _config.yml (Text wie im Lebenslauf) -->
 <section id="about" class="about-section">
     <h2>{{ T.about }}</h2>
-    <div class="about-grid">
+    <div class="cv">
         {% for block in P.about %}
-        <div class="about-card">
-            <span class="category-label">{{ block.category }}</span>
-            <ul>
-                {% for e in block.entries %}
-                <li>
-                    <div class="about-row">
-                        <span class="about-title">{{ e.title }}</span>
-                        {% if e.date %}<span class="about-date">{{ e.date }}</span>{% endif %}
-                    </div>
-                    {% if e.text %}<p>{{ e.text }}</p>{% endif %}
-                </li>
-                {% endfor %}
-            </ul>
+        <div class="cv-block">
+            <h3 class="cv-heading">{{ block.category }}</h3>
+            {% for e in block.entries %}
+            <div class="cv-entry">
+                <div class="cv-main">
+                    {% if e.title %}<p class="cv-title">{{ e.title }}</p>{% endif %}
+                    {% if e.text %}<p class="cv-text">{{ e.text }}</p>{% endif %}
+                    {% if e.bullets %}
+                    <ul class="cv-bullets">
+                        {% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+                {% if e.date %}<span class="cv-date">{{ e.date }}</span>{% endif %}
+            </div>
+            {% endfor %}
         </div>
         {% endfor %}
     </div>

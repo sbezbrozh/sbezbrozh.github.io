@@ -2,7 +2,7 @@
 
 Persönliche Portfolio Website auf Basis des [free-to-engineer portfolio template](https://github.com/lowinertia/free-to-engineer-portfolio-template) von lowinertia.com (CC BY 4.0). Die Seite ist eine **Jekyll** Website, die **GitHub Pages** kostenlos baut und hostet. Du lädst nur die Quelldateien hoch, GitHub erzeugt daraus die fertige Seite.
 
-Inhalt: Startseite mit Kurzprofil, Projekt **Gnomo**, Abschnitt „Über mich“ aus dem Lebenslauf, Skills, Kontakt, Lebenslauf als PDF. Alles gibt es auf Deutsch (`/`) und Englisch (`/en/`), oben rechts schaltet **EN / DE** zwischen den Sprachen um.
+Inhalt: Startseite mit Kurzprofil, das Roboterprojekt, Abschnitt „Über mich“ aus dem Lebenslauf, Skills, Kontakt, Lebenslauf als PDF. Alles gibt es auf Deutsch (`/`) und Englisch (`/en/`), oben rechts schaltet **EN / DE** zwischen den Sprachen um.
 
 ---
 
@@ -53,7 +53,7 @@ Bei einem roten Kreuz in **Actions**: auf den fehlgeschlagenen Lauf klicken, die
 | **Profilfoto** | Foto als `assets/images/profile-image/avatar.jpg` hochladen, in `_config.yml` bei `profile_image` den Dateinamen anpassen | aktuell ist ein Platzhalter mit Initialen drin; quadratisch, mindestens 600 × 600 px |
 | **Telefonnummer im PDF** | `assets/resume/Lebenslauf_Serafim_Bezbrozh.pdf` | die Seite ist öffentlich; überleg dir, ob die Nummer im öffentlichen PDF stehen soll, sonst eine Version ohne Nummer exportieren und gleichnamig ersetzen |
 | **GitHub Name** | `_config.yml`, `external-links: github:` | dann erscheint neben LinkedIn ein GitHub Icon |
-| **Abschnitt Arbeitsweise** | `_projects/gnomo/index.md`, Abschnitt 8 | beschreibt offen, wie das Projekt mit Claude entsteht; formuliere ihn so, dass er genau deiner Rolle entspricht |
+| **Abschnitt Arbeitsweise** | `_projects/ballsammelroboter/index.md`, Abschnitt 8 | beschreibt offen, wie das Projekt mit Claude entsteht; formuliere ihn so, dass er genau deiner Rolle entspricht |
 
 Optional: **Kontaktformular**. Auf [formspree.io](https://formspree.io) kostenlos registrieren, ein Formular anlegen und den Schlüssel aus der Formular URL (`https://formspree.io/f/xyzabcde` → `xyzabcde`) in `_config.yml` bei `formspree-key:` eintragen. Ohne Schlüssel zeigt die Seite stattdessen E Mail, LinkedIn und Lebenslauf als Links. (Hinweis: Im Original Template steht in der Anleitung, man solle die ganze URL eintragen; das erzeugt eine doppelte URL. Hier ist das korrigiert, also nur den Schlüssel.)
 
@@ -67,11 +67,11 @@ Optional: **Kontaktformular**. Auf [formspree.io](https://formspree.io) kostenlo
 | Datei | Inhalt |
 |:--|:--|
 | `_config.yml` | Name, Überschrift, Kurzprofil, Links, „Über mich“ (Ausbildung, Erfahrung, Auszeichnungen), Skills, Farben |
-| `_projects/gnomo/index.md` | die komplette Gnomo Projektseite (Deutsch) |
-| `_projects/gnomo/en.md` | die englische Gnomo Projektseite |
+| `_projects/ballsammelroboter/index.md` | die komplette Projektseite des Roboters (Deutsch) |
+| `_projects/ballsammelroboter/en.md` | die englische Projektseite |
 | `_config.yml`, Block `en:` | englische Fassung von Kurzprofil, „About me“ und Skills |
 | `_data/i18n.yml` | Texte der Oberfläche (Buttons, Navigation) in beiden Sprachen |
-| `_projects/gnomo/` | Bilder und Videos der Projektseite |
+| `_projects/ballsammelroboter/` | Bilder und Videos der Projektseite |
 | `assets/resume/` | Lebenslauf PDF |
 | `css/styles.css` | Gestaltung; eigene Ergänzungen stehen am Dateiende |
 | `_includes/`, `_layouts/` | HTML Bausteine (nur für Änderungen am Aufbau) |
@@ -122,7 +122,7 @@ Jede Seite hat im Kopf `lang: de` oder `lang: en` und mit `alt:` die Adresse ihr
 ## 4. Typische Fehler
 
 - **YAML Einrückung** in `_config.yml` und im Kopf der Projektseiten: nur Leerzeichen, nie Tabs, jede Ebene genau zwei Leerzeichen tiefer. Listenpunkte `- ` exakt untereinander.
-- **Doppelpunkt im Text** (z. B. im Titel): den ganzen Wert in Anführungszeichen setzen, `title: "Gnomo: ..."`.
+- **Doppelpunkt im Text** (z. B. im Titel): den ganzen Wert in Anführungszeichen setzen, `title: "Roboter: ..."`.
 - **Groß und Kleinschreibung**: GitHub unterscheidet `Bild.PNG` und `bild.png`. Der Name in der Markdown Datei muss exakt passen.
 - **Leerzeichen vor `---`** am Dateianfang: Dann wird die Seite nicht gebaut.
 - **Dateigröße**: Einzelne Dateien über 100 MB lehnt GitHub ab, über 25 MB geht der Browser Upload nicht; Videos vorher komprimieren.
@@ -147,6 +147,6 @@ Dann `http://localhost:4000` öffnen. Die Angabe `LC_ALL=...UTF-8` verhindert ei
 - neuer Baustein `video.html` für eigene MP4 Videos, `caption.html` für Bildunterschriften
 - Kontaktformular mit korrekten Feldnamen; ohne Formspree Schlüssel automatisch E Mail und LinkedIn Links
 - Seitentitel und Meta Beschreibung pro Seite, saubere Projekt URL über `permalink`
-- Farben auf Gnomo abgestimmt, Projektbilder werden nicht mehr beschnitten, lesbarere Tabellen und Listen
+- Farben angepasst, Projektbilder werden nicht mehr beschnitten, lesbarere Tabellen und Listen
 
 Lizenz des Templates: CC BY 4.0, lowinertia.com. Der Hinweis im Footer muss deshalb stehen bleiben.
