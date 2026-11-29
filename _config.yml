@@ -13,10 +13,10 @@ name: Serafim Bezbrozh
 greeting: Ich bin              # erscheint als "Ich bin Serafim"
 headline: Student der Maschineningenieurwissenschaften an der ETH Zürich
 description: >- # nicht entfernen: alles bis zum nächsten Abschnitt wird ein Absatz
-  Ich studiere seit September 2026 Maschineningenieurwissenschaften an der ETH Zürich.
-  Neben dem Studium arbeite ich an einem Roboter, der nach dem Tischtennistraining die Bälle
-  in der Halle einsammelt. Auf dieser Seite stelle ich das Projekt vor und erzähle, wie weit
-  ich bisher gekommen bin. Gerade suche ich mein erstes Praktikum im Maschinenbau.
+  Ich studiere Maschinenbau an der ETH Zürich und habe mein Abitur mit der Note 1,0 abgeschlossen.
+  Für meine Leistungen in Mathematik und Physik wurde ich mit dem DMV- bzw. DPG-Abiturpreis ausgezeichnet.
+  Neben meinem Studium beschäftige ich mich mit technischen Projekten, Programmierung und Machine Learning.
+  Außerdem bringe ich einen internationalen Bildungshintergrund und Sprachkenntnisse in fünf Sprachen mit.
 
 # Profilbild: Datei in assets/images/profile-image/ ablegen und hier den Namen anpassen.
 # Quadratisch, mindestens 600 x 600 px.
@@ -129,10 +129,10 @@ en:
   greeting: I'm
   headline: Mechanical Engineering student at ETH Zurich
   description: >-
-    I have been studying Mechanical Engineering at ETH Zurich since September 2026.
-    Alongside my studies I am working on a robot that collects the balls in the hall after
-    table tennis training. On this site I present the project and show how far I have got so far.
-    I am currently looking for my first mechanical engineering internship.
+    I study Mechanical Engineering at ETH Zurich and graduated from secondary school with an Abitur grade of 1.0.
+    For my achievements in mathematics and physics I received the DMV and DPG Abitur prizes.
+    Alongside my studies I work on technical projects, programming and machine learning.
+    I also bring an international educational background and speak five languages.
   about:
     - category: Education
       entries:
