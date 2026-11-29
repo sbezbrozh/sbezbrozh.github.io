@@ -8,7 +8,7 @@ description: >-
   Nach jedem Training liegen in der Halle überall Bälle, und am Ende sammeln wir sie per Hand ein.
   Deshalb arbeite ich an einem kleinen Roboter, der das selbst erledigt. Hier zeige ich, wie weit ich bisher bin:
   die Konstruktion in Fusion 360, die Ballerkennung mit Machine Learning, die Elektronik und eine Simulation,
-  in der der Roboter eine ganze Halle abfährt. Gebaut ist er noch nicht, das ist der nächste Schritt.
+  in der der Roboter eine ganze Halle abfährt. Gerade fertige ich die Teile und baue den ersten Prototyp.
 skills:
   - Autodesk Fusion 360
   - 3D-Druck
@@ -63,7 +63,7 @@ Auf den erzeugten Testbildern findet BallNet bis 3 m Entfernung über 90 % der B
 
 ## Eine Simulation der ganzen Halle
 
-Weil es noch keine Hardware gibt, lief die komplette Kette erst einmal in einer Simulation. Die simulierte Halle ist 18 × 10 m groß und hat zwei Boxen mit Tischen und 150 Bällen. Das Kameramodell lässt Bälle auch hinter Hindernissen verschwinden und erzeugt hin und wieder Fehlerkennungen. Der Roboter plant seine Wege mit A* und wechselt zwischen Suchen, Hinfahren, Ausrichten und Einsammeln.
+Bevor ich mit dem Bau angefangen habe, lief die komplette Kette in einer Simulation. Die simulierte Halle ist 18 × 10 m groß und hat zwei Boxen mit Tischen und 150 Bällen. Das Kameramodell lässt Bälle auch hinter Hindernissen verschwinden und erzeugt hin und wieder Fehlerkennungen. Der Roboter plant seine Wege mit A* und wechselt zwischen Suchen, Hinfahren, Ausrichten und Einsammeln.
 
 {% include video.html src="mission.mp4" poster="mission_poster.png" caption="Die Simulation von oben im Zeitraffer. Grüne Kreise sind Ziele, rote Kreuze Bälle, die er nicht erreicht, die graue Linie ist der gefahrene Weg." %}
 
@@ -98,4 +98,4 @@ Pi und Pico sprechen über UART miteinander, mit COBS-Rahmen und einer CRC16-Pr�
 
 ## Wie es weitergeht
 
-Als Nächstes bestelle ich die Teile und drucke die Bauteile im Student Project House der ETH. Sobald der Prototyp fährt, nehme ich in mehreren Hallen Bilder auf und trainiere BallNet damit neu. Am echten Roboter will ich auch messen, wie gut meine Annahmen zu Reibung und Motoren stimmen, und ihn dann nach einem richtigen Training ausprobieren. Später soll noch eine App dazukommen, in der man für jede Halle hinterlegt, wo die Tische und Durchgänge stehen.
+Inzwischen habe ich angefangen, die Teile im Student Project House der ETH zu fertigen und den Prototyp aufzubauen. Sobald er fährt, nehme ich in mehreren Hallen Bilder auf und trainiere BallNet damit neu. Am echten Roboter will ich auch messen, wie gut meine Annahmen zu Reibung und Motoren stimmen, und ihn dann nach einem richtigen Training ausprobieren. Später soll noch eine App dazukommen, in der man für jede Halle hinterlegt, wo die Tische und Durchgänge stehen.

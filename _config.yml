@@ -28,7 +28,7 @@ resume-url: /assets/resume/Lebenslauf_Serafim_Bezbrozh.pdf
 # Externe Links: nur den eigenen Namensteil der URL eintragen. Leere Einträge erzeugen kein Icon.
 external-links:
   linkedin: serafim-bezbrozh   # https://www.linkedin.com/in/serafim-bezbrozh
-  github: sbezbrozh            # https://github.com/sbezbrozh
+  github:
   stackoverflow:
   medium:
   x-twitter:

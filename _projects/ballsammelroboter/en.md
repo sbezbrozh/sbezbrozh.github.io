@@ -9,7 +9,7 @@ description: >-
   After every training session there are balls all over the hall, and at the end we pick them up by hand.
   So I am working on a small robot that does this on its own. This page shows how far I have got:
   the design in Fusion 360, ball detection with machine learning, the electronics, and a simulation
-  in which the robot drives through an entire hall. It has not been built yet; that is the next step.
+  in which the robot drives through an entire hall. I am now making the parts and building the first prototype.
 skills:
   - Autodesk Fusion 360
   - 3D printing
@@ -64,7 +64,7 @@ On the generated test images BallNet finds more than 90 % of the balls up to 3 m
 
 ## A simulation of the whole hall
 
-Since there is no hardware yet, the whole pipeline ran in a simulation first. The simulated hall is 18 × 10 m with two courts, tables and 150 balls. The camera model lets balls disappear behind obstacles and now and then produces false detections. The robot plans its paths with A* and switches between searching, driving to a ball, aligning and collecting.
+Before I started building, the whole pipeline ran in a simulation. The simulated hall is 18 × 10 m with two courts, tables and 150 balls. The camera model lets balls disappear behind obstacles and now and then produces false detections. The robot plans its paths with A* and switches between searching, driving to a ball, aligning and collecting.
 
 {% include video.html src="mission.mp4" poster="mission_poster.png" caption="The simulation from above in time lapse. Green circles are targets, red crosses are balls it cannot reach, and the grey line is the path it drove." %}
 
@@ -99,4 +99,4 @@ The Pi and the Pico talk over UART using COBS framing and a CRC16 checksum. If n
 
 ## What comes next
 
-Next I will order the parts and print the components at ETH's Student Project House. Once the prototype drives, I will record images in several halls and retrain BallNet on them. On the real robot I also want to measure how well my assumptions about friction and the motors hold up, and then try it after an actual training session. Later I would like to add an app where you store, for each hall, where the tables and passages are.
+I have started making the parts at ETH's Student Project House and assembling the prototype. Once it drives, I will record images in several halls and retrain BallNet on them. On the real robot I also want to measure how well my assumptions about friction and the motors hold up, and then try it after an actual training session. Later I would like to add an app where you store, for each hall, where the tables and passages are.
