@@ -1022,3 +1022,5 @@ footer p {
 /* Sprachumschalter DE / EN */
 nav .lang-switch span { font-size: 15px; font-weight: 600; letter-spacing: .06em; color: #66717e; border: 1px solid var(--border-color); border-radius: 8px; padding: 3px 8px; }
 nav .lang-switch:hover span { color: var(--highlight-color); border-color: var(--highlight-color); }
+
+.cv-text strong, .cv-bullets strong { font-weight: 600; color: var(--text-color); }

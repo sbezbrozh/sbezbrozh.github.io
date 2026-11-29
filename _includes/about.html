@@ -10,10 +10,10 @@
             <div class="cv-entry">
                 <div class="cv-main">
                     {% if e.title %}<p class="cv-title">{{ e.title }}</p>{% endif %}
-                    {% if e.text %}<p class="cv-text">{{ e.text }}</p>{% endif %}
+                    {% if e.text %}<p class="cv-text">{{ e.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
                     {% if e.bullets %}
                     <ul class="cv-bullets">
-                        {% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}
+                        {% for b in e.bullets %}<li>{{ b | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>{% endfor %}
                     </ul>
                     {% endif %}
                 </div>
