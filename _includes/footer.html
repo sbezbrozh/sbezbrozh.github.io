@@ -1,0 +1,20 @@
+{% include lang.html %}
+<footer>
+    <div class="footer-content">
+        <div class="links">
+            <a href="{{ H }}">
+                <span>{{ T.home }}</span>
+            </a>
+            <a href="{{ H }}projects/">
+                <span>{{ T.projects }}</span>
+            </a>
+            <a href="{{site.resume-url}}" target="_blank" rel="noopener noreferrer">
+                <span>{{ T.resume }}</span>
+            </a>
+        </div>
+    </div>
+    <div class="license">
+        <span>© {{ site.time | date: "%Y" }} {{ site.name }} · <a class="help" href="mailto:{{ site.email }}">{{ site.email }}</a></span>
+        <p>{{ T.based_on }} Free-To-Engineer portfolio template © 2025 by lowinertia.com is licensed under <a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1">CC BY 4.0</a></p>
+    </div>
+</footer>

@@ -1,0 +1,24 @@
+{% include lang.html %}
+<section id="skills" class="skills-section">
+    <h2>Skills</h2>
+        
+    <ul class="skill-categories">
+        {% for skill in P.skills %}
+          <li>
+            <div class="skills-card">
+              <span class="category-label">{{ skill.category}}</span>
+            
+              <ul class="skills-list">
+                {% for skill in skill.tools %}
+                  <li class="skill">
+                    {{ skill }}
+                  </li>
+                {% endfor %}
+                </ul>
+            </div>
+            
+          </li> 
+        {% endfor %}
+      </ul>
+
+</section>

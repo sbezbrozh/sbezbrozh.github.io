@@ -1,0 +1,23 @@
+{% include lang.html %}
+<!-- Über mich: Inhalte kommen aus "about" in _config.yml -->
+<section id="about" class="about-section">
+    <h2>{{ T.about }}</h2>
+    <div class="about-grid">
+        {% for block in P.about %}
+        <div class="about-card">
+            <span class="category-label">{{ block.category }}</span>
+            <ul>
+                {% for e in block.entries %}
+                <li>
+                    <div class="about-row">
+                        <span class="about-title">{{ e.title }}</span>
+                        {% if e.date %}<span class="about-date">{{ e.date }}</span>{% endif %}
+                    </div>
+                    {% if e.text %}<p>{{ e.text }}</p>{% endif %}
+                </li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endfor %}
+    </div>
+</section>

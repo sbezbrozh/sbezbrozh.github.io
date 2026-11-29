@@ -1,0 +1,4 @@
+{% comment %} Setzt L (Sprache), T (Oberflächentexte), P (Profilinhalte) und H (Startseite der Sprache) {% endcomment %}
+{% assign L = page.lang | default: site.lang | default: 'de' %}
+{% assign T = site.data.i18n[L] %}
+{% if L == 'en' %}{% assign P = site.en %}{% assign H = '/en/' %}{% else %}{% assign P = site %}{% assign H = '/' %}{% endif %}

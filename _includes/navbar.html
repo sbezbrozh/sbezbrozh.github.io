@@ -1,0 +1,40 @@
+{% include lang.html %}
+<!-- _includes/nav.html -->
+<nav>
+    <div class="left">
+        <a href="{{ H }}">{{site.name}}</a>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="right desktop-nav">
+        <a href="{{ H }}">
+            <span>{{ T.home }}</span>
+        </a>
+        <a href="{{ H }}projects/">
+            <span>{{ T.projects }}</span>
+        </a>
+        {% if page.alt %}<a class="lang-switch" href="{{ page.alt }}" hreflang="{% if L == 'en' %}de{% else %}en{% endif %}" title="{{ T.switch_label }}"><span>{{ T.switch_short }}</span></a>{% endif %}
+        <a href="{{site.resume-url}}" target="_blank" rel="noopener noreferrer">
+            <span>{{ T.resume }}</span>
+        </a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-toggle" aria-label="{{ T.menu }}">
+        <i class="fa fa-bars fa-2x"></i>
+    </button>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav">
+        <a href="{{ H }}">
+            <span>{{ T.home }}</span>
+        </a>
+        <a href="{{ H }}projects/">
+            <span>{{ T.projects }}</span>
+        </a>
+        {% if page.alt %}<a class="lang-switch" href="{{ page.alt }}" hreflang="{% if L == 'en' %}de{% else %}en{% endif %}" title="{{ T.switch_label }}"><span>{{ T.switch_short }}</span></a>{% endif %}
+        <a href="{{site.resume-url}}" target="_blank" rel="noopener noreferrer">
+            <span>{{ T.resume }}</span>
+        </a>
+    </div>
+</nav>

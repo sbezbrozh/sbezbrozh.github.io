@@ -1,0 +1,43 @@
+# Texte der Oberfläche in beiden Sprachen
+de:
+  home: Home
+  projects: Projekte
+  resume: Lebenslauf
+  resume_pdf: Lebenslauf (PDF)
+  about: Über mich
+  skills: Skills
+  contact: Kontakt
+  more_about: Mehr über mich
+  read_more: Mehr erfahren →
+  overview: Projektüberblick
+  skills_used: Eingesetzte Skills
+  contact_text: Am schnellsten erreichen Sie mich per E-Mail oder über LinkedIn.
+  name: Name
+  email: E-Mail
+  message: Nachricht
+  send: Nachricht senden
+  switch_label: English
+  switch_short: EN
+  menu: Menü öffnen
+  based_on: Basiert auf dem
+en:
+  home: Home
+  projects: Projects
+  resume: Resume
+  resume_pdf: Resume (PDF, German)
+  about: About me
+  skills: Skills
+  contact: Contact
+  more_about: More about me
+  read_more: Read more →
+  overview: Project overview
+  skills_used: Skills used
+  contact_text: The quickest way to reach me is by email or on LinkedIn.
+  name: Name
+  email: Email
+  message: Message
+  send: Send message
+  switch_label: Deutsch
+  switch_short: DE
+  menu: Open menu
+  based_on: Based on the

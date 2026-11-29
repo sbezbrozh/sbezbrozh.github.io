@@ -1,0 +1,12 @@
+{% comment %}
+  Eigenes Video aus dem Projektordner einbinden (mp4), läuft stumm in Schleife wie ein GIF.
+  Verwendung: {% include video.html src="film.mp4" poster="film_poster.png" caption="Text" %}
+{% endcomment %}
+{% assign page_url_without_index = page.url | remove: 'index' | remove: '.html' %}{% if page.assets %}{% assign page_url_without_index = page.assets %}{% endif %}
+<figure class="project-video">
+    <video autoplay muted loop playsinline preload="metadata"
+        {% if include.poster %}poster="{{ page_url_without_index }}{{ include.poster }}"{% endif %}>
+        <source src="{{ page_url_without_index }}{{ include.src }}" type="video/mp4">
+    </video>
+    {% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

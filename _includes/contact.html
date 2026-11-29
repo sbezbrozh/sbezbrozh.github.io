@@ -1,0 +1,33 @@
+{% include lang.html %}
+<!-- SECTION 4: Contact-->
+<section id="contact" class="contact-section">
+    <h2>{{ T.contact }}</h2>
+
+    <div class="group">
+        {% if site.formspree-key and site.formspree-key != "" %}
+        <form action="https://formspree.io/f/{{ site.formspree-key }}" method="POST">
+            <label for="name">{{ T.name }}</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+
+            <label for="email">{{ T.email }}</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+
+            <label for="message">{{ T.message }}</label>
+            <textarea id="message" cols="30" rows="10" name="message" required></textarea>
+
+            <button type="submit">{{ T.send }}</button>
+        </form>
+        {% else %}
+        <div class="contact-direct">
+            <p>{{ T.contact_text }}</p>
+            <p class="contact-links">
+                <a href="mailto:{{ site.email }}"><i class="fa-solid fa-envelope"></i> {{ site.email }}</a>
+                {% if site.external-links.linkedin %}
+                <a href="https://www.linkedin.com/in/{{ site.external-links.linkedin }}/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                {% endif %}
+                <a href="{{ site.resume-url }}" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf"></i> {{ T.resume_pdf }}</a>
+            </p>
+        </div>
+        {% endif %}
+    </div>
+</section>

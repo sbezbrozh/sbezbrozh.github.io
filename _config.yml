@@ -1,0 +1,296 @@
+# Portfolio von Serafim Bezbrozh
+# Basis: free-to-engineer portfolio template von lowinertia.com (CC BY 4.0)
+#
+# Fast alles, was du ändern willst, steht in dieser Datei.
+# Achtung bei YAML: Einrückung immer mit Leerzeichen (nie Tabs), und genau so tief wie die Zeile darüber.
+
+title: Serafim Bezbrozh | Portfolio   # Text im Browser Tab
+
+# ---------------------------------------------------------------
+# Hero (oberster Bereich der Startseite)
+# ---------------------------------------------------------------
+name: Serafim Bezbrozh
+greeting: Ich bin              # erscheint als "Ich bin Serafim"
+headline: Maschinenbau an der ETH Zürich · Robotik, Konstruktion und Machine Learning
+description: >- # nicht entfernen: alles bis zum nächsten Abschnitt wird ein Absatz
+  Ich studiere seit September 2026 Maschineningenieurwissenschaften an der ETH Zürich.
+  Mein Abitur habe ich als Jahrgangsbester mit 1,0 abgeschlossen, ausgezeichnet mit dem
+  DMV und DPG Abiturpreis. Mein aktuelles Projekt ist Gnomo, ein autonomer Roboter, der
+  Tischtennisbälle in der Halle einsammelt: vom vollständigen CAD Modell in Fusion über
+  eine eigene Ballerkennung mit neuronalem Netz bis zur Echtzeitfirmware und einer
+  Simulation der ganzen Mission. Ich suche ein erstes Praktikum im Maschinenbau.
+
+# Profilbild: Datei in assets/images/profile-image/ ablegen und hier den Namen anpassen.
+# Quadratisch, mindestens 600 x 600 px.
+profile_image: /assets/images/profile-image/serafim.jpg
+
+# Lebenslauf als PDF in assets/resume/ (wird über "Lebenslauf" in Navigation und Footer verlinkt)
+resume-url: /assets/resume/Lebenslauf_Serafim_Bezbrozh.pdf
+
+# Externe Links: nur den eigenen Namensteil der URL eintragen. Leere Einträge erzeugen kein Icon.
+external-links:
+  linkedin: serafim-bezbrozh   # https://www.linkedin.com/in/serafim-bezbrozh
+  github: sbezbrozh            # https://github.com/sbezbrozh
+  stackoverflow:
+  medium:
+  x-twitter:
+  threads:
+  instagram:
+  youtube:
+  discord:
+  bluesky:
+
+email: sbezbrozh@student.ethz.ch
+
+# ---------------------------------------------------------------
+# Über mich (eigener Abschnitt, aus dem Lebenslauf)
+# ---------------------------------------------------------------
+about:
+  - category: Ausbildung
+    entries:
+      - title: ETH Zürich, B.Sc. Maschineningenieurwissenschaften
+        date: seit 09/2026
+      - title: Adolf Reichwein Gymnasium Heusenstamm
+        date: 08/2022 bis 06/2026
+        text: Abitur als Jahrgangsbester mit 1,0. Tutorensprecher und Vertreter des Tutoriums Physik.
+      - title: Schülerstudium an der Goethe Universität Frankfurt
+        date: 09/2023 bis 03/2026
+        text: Mehr als 10 Module in Mathematik und Physik besucht. Analysis I und II sowie Lineare Algebra I und II bestanden.
+      - title: Strothoff International School Dreieich
+        date: 08/2016 bis 08/2022
+        text: Vollstipendium für schulische und außerschulische Leistungen, Unterricht auf Englisch.
+
+  - category: Erfahrung
+    entries:
+      - title: AMIV an der ETH, External Relations Team und Kontakt Team
+        date: seit 09/2026
+        text: Pflege und Ausbau der Kontakte des Fachvereins zu Unternehmen und Industriepartnern.
+      - title: Online Nachhilfelehrer auf Superprof.de
+        date: seit 05/2025
+        text: Mathematik, Physik und Chemie für über 30 Schüler, Vorbereitung auf Abitur, Matura und Universitätsklausuren.
+      - title: Ehrenamtlicher Tischtennistrainer
+        date: seit 03/2021
+        text: Über 50 Spieler vom Anfänger bis zum Leistungssportler, Einzel und Gruppentraining, Lehrgänge und Workshops.
+      - title: Ehrenamtlicher Nachhilfelehrer
+        date: seit 08/2022
+        text: Mathematik und Physik für Schüler mit finanziellen Schwierigkeiten und Migrationshintergrund.
+
+  - category: Auszeichnungen
+    entries:
+      - title: Stipendium der Stiftung Sparkasse Langen Seligenstadt
+        date: 10/2026
+        text: Förderung des Bachelorstudiums an der ETH Zürich für herausragende akademische Leistungen.
+      - title: DMV Abiturpreis Mathematik
+        date: 06/2026
+        text: Deutsche Mathematiker Vereinigung, durchgehend 15 Punkte.
+      - title: DPG Abiturpreis Physik
+        date: 06/2026
+        text: Deutsche Physikalische Gesellschaft, durchgehend 15 Punkte.
+      - title: e fellows.net Stipendium
+        date: 06/2026
+      - title: Tischtennis Leistungssport
+        text: Zweimal Bronze bei den Deutschen Meisterschaften (2023, 2024), mehrfach Platz 1 in Hessen, Regionalliga (4. Liga).
+
+# ---------------------------------------------------------------
+# Skills (Kategorien mit Werkzeugen)
+# ---------------------------------------------------------------
+skills:
+  - category: CAD und Konstruktion
+    tools:
+    - Autodesk Fusion
+    - Siemens NX
+    - Gelenke und Bewegungsstudien
+    - Kollisionsprüfung
+    - Konstruktion für 3D Druck (PETG, TPU)
+  - category: Programmierung
+    tools:
+    - Python
+    - C++
+    - NumPy, Pandas, Matplotlib
+    - scikit-learn
+    - Embedded C++ (RP2350)
+  - category: Machine Learning und Robotik
+    tools:
+    - Objekterkennung (CenterNet Prinzip)
+    - Synthetische Trainingsdaten
+    - Tracking und Sensorfusion
+    - A* Pfadplanung
+    - Simulation als Systemtest
+  - category: Elektronik und Regelung
+    tools:
+    - Raspberry Pi 5, Pico 2
+    - Motortreiber und Encoder
+    - PI Regler mit Vorsteuerung
+    - UART Protokoll (COBS, CRC16)
+    - Akku und Leistungsauslegung
+  - category: KI Werkzeuge
+    tools:
+    - Claude
+    - Prompt Engineering
+    - KI Agenten und Automatisierung
+  - category: Sprachen
+    tools:
+    - Deutsch (Muttersprache)
+    - Russisch (Muttersprache)
+    - Englisch (C2)
+    - Spanisch (C1)
+    - Mandarin (B2)
+
+# ---------------------------------------------------------------
+# Englische Version (Seiten unter /en/). Gleicher Aufbau wie oben.
+# ---------------------------------------------------------------
+en:
+  greeting: I'm
+  headline: Mechanical Engineering at ETH Zurich · Robotics, Design and Machine Learning
+  description: >-
+    I have been studying Mechanical Engineering at ETH Zurich since September 2026.
+    I graduated top of my class from secondary school with a perfect 1.0 Abitur and received
+    the national subject prizes in mathematics (DMV) and physics (DPG). My current project is
+    Gnomo, an autonomous robot that collects table tennis balls in sports halls: from a complete
+    CAD model in Fusion and a custom neural network for ball detection to real time firmware
+    and a simulation of the entire mission. I am looking for my first mechanical engineering internship.
+  about:
+    - category: Education
+      entries:
+        - title: ETH Zurich, B.Sc. Mechanical Engineering
+          date: since 09/2026
+        - title: Adolf Reichwein Gymnasium Heusenstamm, Germany
+          date: 08/2022 to 06/2026
+          text: Abitur (German university entrance qualification) with 1.0, top of my class. Student tutor representative and physics tutorial representative.
+        - title: Early university studies at Goethe University Frankfurt
+          date: 09/2023 to 03/2026
+          text: Attended more than 10 mathematics and physics modules alongside school. Passed Analysis I and II and Linear Algebra I and II.
+        - title: Strothoff International School Dreieich, Germany
+          date: 08/2016 to 08/2022
+          text: Full scholarship for academic and extracurricular achievement, taught in English.
+    - category: Experience
+      entries:
+        - title: AMIV at ETH, External Relations Team and Kontakt Team
+          date: since 09/2026
+          text: Maintaining and expanding the student association's relationships with companies and industry partners.
+        - title: Online tutor on Superprof
+          date: since 05/2025
+          text: Mathematics, physics and chemistry for more than 30 students, preparing them for the Abitur, the Matura and university exams.
+        - title: Volunteer table tennis coach
+          date: since 03/2021
+          text: More than 50 players from beginners to competitive athletes; individual and group training, camps and workshops.
+        - title: Volunteer tutor
+          date: since 08/2022
+          text: Mathematics and physics for students facing financial hardship and students with a migration background.
+    - category: Awards
+      entries:
+        - title: Scholarship of the Stiftung Sparkasse Langen Seligenstadt
+          date: 10/2026
+          text: Funding for my bachelor's studies at ETH Zurich for outstanding academic achievement.
+        - title: DMV Abitur Prize in Mathematics
+          date: 06/2026
+          text: German Mathematical Society, top marks (15 of 15 points) throughout.
+        - title: DPG Abitur Prize in Physics
+          date: 06/2026
+          text: German Physical Society, top marks (15 of 15 points) throughout.
+        - title: e fellows.net scholarship
+          date: 06/2026
+        - title: Competitive table tennis
+          text: Two bronze medals at the German Championships (2023, 2024), multiple Hessian champion, Regionalliga (4th German league).
+  skills:
+    - category: CAD and Design
+      tools:
+      - Autodesk Fusion
+      - Siemens NX
+      - Joints and motion studies
+      - Interference checks
+      - Design for 3D printing (PETG, TPU)
+    - category: Programming
+      tools:
+      - Python
+      - C++
+      - NumPy, Pandas, Matplotlib
+      - scikit-learn
+      - Embedded C++ (RP2350)
+    - category: Machine Learning and Robotics
+      tools:
+      - Object detection (CenterNet approach)
+      - Synthetic training data
+      - Tracking and sensor fusion
+      - A* path planning
+      - Simulation as a system test
+    - category: Electronics and Control
+      tools:
+      - Raspberry Pi 5, Pico 2
+      - Motor drivers and encoders
+      - PI control with feedforward
+      - UART protocol (COBS, CRC16)
+      - Battery and power budgeting
+    - category: AI Tools
+      tools:
+      - Claude
+      - Prompt engineering
+      - AI agents and automation
+    - category: Languages
+      tools:
+      - German (native)
+      - Russian (native)
+      - English (C2)
+      - Spanish (C1)
+      - Mandarin Chinese (B2)
+
+# ---------------------------------------------------------------
+# Kontaktformular über formspree.io
+# Auf formspree.io kostenlos registrieren, ein Formular anlegen und NUR den 8 stelligen
+# Schlüssel hier eintragen (z. B. xyzabcde), nicht die ganze URL.
+# Solange das Feld leer ist, zeigt die Seite statt des Formulars einen E Mail Link.
+# ---------------------------------------------------------------
+formspree-key:
+
+# ---------------------------------------------------------------
+# Farben. Abgestimmt auf Gnomo: dunkles Blaugrau und Ballorange.
+# ---------------------------------------------------------------
+colors:
+  text: "#0f1720"
+  border: "#d8dde4"
+  link: "#c4511a"
+  highlight: "#e8601c"
+  background: "#ffffff"
+  light_background: "#f3f5f8"
+
+# Weitere Themes zum Ausprobieren (Werte oben unter colors einsetzen):
+# basic:  text "#1a1c20", border "#ddd",    link "#4a76ee", highlight "#0c0cf2", background "#ffffff", light_background "#f3f5fb"
+# mint:   text "#2c3333", border "#e0f2ef", link "#40b3a2", highlight "#2a9d8f", background "#f7fbfa", light_background "#f0f9f7"
+
+#########################################################################################################
+# Build Einstellungen. Hier nur ändern, wenn du weißt, was du tust.
+
+lang: de
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:path/
+
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: 'highlight'
+    span:
+      line_numbers: false
+    block:
+      line_numbers: false
+      start_line: 1
+      indent: 0
+
+plugins:
+  - jekyll-feed
+
+include:
+  - _projects
+
+exclude:
+  - README.md
+  - LICENSE
+  - Reference
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
